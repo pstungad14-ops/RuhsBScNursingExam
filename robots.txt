@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pstungad14-ops.github.io/RuhsBScNursingExam/sitemap.xml
